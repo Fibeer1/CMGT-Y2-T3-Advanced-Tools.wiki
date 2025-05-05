@@ -81,4 +81,4 @@ Figure 5: Frame rate over time for test 2.
 Performing these tests and comparing them gave me valuable insight into how the physics system in Unity works, along with what its limits are on a high-end computer. Developing the prototype also taught me a great deal about setting up tests and interpreting data in a clear and concise way. These insights can also guide me when targeting lower-end hardware or mobile devices. Overall, this assignment has largely improved my understanding of physics optimization in Unity, as well as how it processes large amounts of data. Because of this, I feel more confident in making performance-conscious decisions in future projects.
 
 ## References
-Yang, F. (2015). Collision detection in computer games (DH2323 Collision Detection I). KTH Royal Institute of Technology. https://www.kth.se/social/files/574684e8f2765458722b5565/DH2323%20Collision%20Detection%20I.pdf
+_Yang, F. (2015). Collision detection in computer games (DH2323 Collision Detection I). KTH Royal Institute of Technology. https://www.kth.se/social/files/574684e8f2765458722b5565/DH2323%20Collision%20Detection%20I.pdf_
