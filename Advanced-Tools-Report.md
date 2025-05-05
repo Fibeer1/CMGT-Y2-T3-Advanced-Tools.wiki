@@ -23,11 +23,11 @@ Test parameters:
 - Environment: Dynamic (Constantly rotating box in which the objects are spawned)
 - Test duration: 5 seconds
 
-Test setup:
+Test setup (used for both tests):
 ### ![Test SetupSmall](https://github.com/user-attachments/assets/74449186-2197-4f98-9cca-1b1d9b9e13b1)
 
 ### Results
-3 Tests were conducted, all with the same parameters except for the object type. A cube, sphere and custom subdivided cube (which uses a convex collider) (fig. 2) were used for each test. The target framerate for the program was also capped at 60, which is why the tests' average value is around 60 FPS. As you can see in the graph below (fig. 3), the frame rate is mostly the same for each object type, with sudden spikes in performance at some points, due to many collisions happening at once. The positive spikes recorded during the test are most likely a result of Unity "catching up" after a loss in frames. This "catching up" behavior may give the appearance of a brief FPS boost as the engine recalibrates after a high-stress moment. This is also seen in the boosts in FPS after every lag spike in the graph. This also happens, because a large amount of objects was simulated in one frame (which causes the lag spike), and in the next frame the system does not have as much memory to process, leading to the aforementioned boost in FPS. This is also why the Mesh Cube has the highest average FPS when compared to the other two object types.
+3 Tests were conducted, all with the same parameters except for the object type. A cube, sphere and custom subdivided cube (which uses a convex mesh collider) (fig. 2) were used for each test. The target framerate for the program was also set to 60, which is why the tests' average value is around 60 FPS. As you can see in the graph below (fig. 3), the frame rate is mostly the same for each object type, with sudden spikes in performance at some points, due to many collisions happening at once. The positive spikes recorded during the test are most likely a result of Unity "catching up" after a loss in frames. This "catching up" behavior may give the appearance of a brief FPS boost as the engine recalibrates after a high-stress moment. This is also seen in the boosts in FPS after every lag spike in the graph. This also happens, because a large amount of objects was simulated in one frame (which causes the lag spike), and in the next frame the system does not have as much memory to process, leading to the aforementioned boost in FPS. This is also why the Mesh Cube has the highest average FPS when compared to the other two object types.
 
 Cube: has the most consistent frame rate, with the least amount of spikes but the spikes that did occur are not small, with the largest one dropping to 38~ FPS (Frames Per Second) at the start of the test.
 
@@ -58,13 +58,27 @@ Test parameters:
 - Object type: Bouncy
 - Environment: Dynamic (Constantly rotating box in which the objects are spawned)
 - Test duration: 5 seconds
+
 ### Results
+3 Tests were conducted again, this time with extremely varying results. The frame rate during all of them was so low that the highest amount of frames recorded is 120.
 
+Cube: consistently low, not as varied as the sphere, but also began to stabilize some time after the test has started. Overall much less performance than the sphere, but slightly higher than the mesh cube.
 
-[Average frame rate, chart which shows the frame rate during the test and highlights and explains spikes]
+Cube average FPS: 16,41
+
+Sphere: highly varied performance, with a massive spike around 75% into the test. Overall, much higher performance than the cube and mesh cube.
+
+Sphere average FPS: 30,04
+
+Mesh Cube: started off at a low frame rate, but as opposed to the other two object types, it gradually got higher to the point where it would stay mostly consistent.
+
+Mesh Cube average FPS: 15,73
+
+Figure 4: Frame rate over time for test 2.
+![Test 2 GraphSmall](https://github.com/user-attachments/assets/dafd991d-fa2b-42a6-9e1a-6345bf16ca07)
 
 # Conclusion
-[Talk about what I've learned from doing this project and these test, and how they're gonna help me develop more optimized games in the future]
+[Compare the two tests and talk about what I've learned from doing this project and these test, and how they're gonna help me develop more optimized games in the future]
 
 
 ## References
