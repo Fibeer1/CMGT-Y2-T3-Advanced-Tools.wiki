@@ -5,7 +5,7 @@
 [What's in my unity project and how it enables easy and customizable testing]
 
 # Project Progress
-[What i did during the project and when]
+[What i did during the project and when, also show a picture of my commits throughout the project]
 
 # Test 1
 ### Characteristics
