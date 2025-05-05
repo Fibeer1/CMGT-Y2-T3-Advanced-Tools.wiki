@@ -1,5 +1,8 @@
 # Introduction
-[What this project is about, its affiliation to Saxion and why i chose collision detection as an advanced tool to research]
+[What this project is about, its affiliation to Saxion and why i chose collision detection as an advanced tool to research, also include a scientific source to justify my decision]
+
+# Prototype
+[What's in my unity project and how it enables easy and customizable testing]
 
 # Project Progress
 [What i did during the project and when]
