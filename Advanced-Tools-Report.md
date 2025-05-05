@@ -23,11 +23,11 @@ Test parameters:
 - Environment: Dynamic (Constantly rotating box in which the objects are spawned)
 - Test duration: 5 seconds
 
-Test setup (used for both tests):
+Figure 2: Test setup (used for both tests):
 ### ![Test SetupSmall](https://github.com/user-attachments/assets/74449186-2197-4f98-9cca-1b1d9b9e13b1)
 
 ### Results
-3 Tests were conducted, all with the same parameters except for the object type. A cube, sphere and custom subdivided cube (which uses a convex mesh collider) (fig. 2) were used for each test. The target framerate for the program was also set to 60, which is why the tests' average value is around 60 FPS (Frames Per Second). As you can see in the graph below (fig. 3), the frame rate is mostly the same for each object type, with sudden spikes in performance at some points, due to many collisions happening at once. The positive spikes recorded during the test are most likely a result of Unity "catching up" after a loss in frames. This "catching up" behavior may give the appearance of a brief FPS boost as the engine recalibrates after a high-stress moment. This also happens, because a large amount of objects was simulated in one frame (which causes the lag spike), and in the next frame the system does not have as much memory to process, leading to the aforementioned boost in FPS. This is also why the Mesh Cube has the highest average FPS when compared to the other two object types.
+3 Tests were conducted, all with the same parameters except for the object type. A cube, sphere and custom subdivided cube (which uses a convex mesh collider) (fig. 3) were used for each test. The target framerate for the program was also set to 60, which is why the tests' average value is around 60 FPS (Frames Per Second). As you can see in the graph below (fig. 4), the frame rate is mostly the same for each object type, with sudden spikes in performance at some points, due to many collisions happening at once. The positive spikes recorded during the test are most likely a result of Unity "catching up" after a loss in frames. This "catching up" behavior may give the appearance of a brief FPS boost as the engine recalibrates after a high-stress moment. This also happens, because a large amount of objects was simulated in one frame (which causes the lag spike), and in the next frame the system does not have as much memory to process, leading to the aforementioned boost in FPS. This is also why the Mesh Cube has the highest average FPS when compared to the other two object types.
 
 Cube: has the most consistent frame rate, with the least amount of spikes but the spikes that did occur are not small, with the largest one dropping to 38~ FPS at the start of the test.
 
@@ -41,11 +41,11 @@ Mesh Cube: largest number of spikes consistently occurring throughout the test.
 
 Mesh Cube average FPS: 59,62
 
-Figure 2: Subdivided cube (Mesh Cube) topology:
+Figure 3: Subdivided cube (Mesh Cube) topology:
 ### ![MeshCube](https://github.com/user-attachments/assets/0f19cf50-42af-43af-bc68-5d3184c39c21)
 
 
-Figure 3: Frame rate over time for test 1.
+Figure 4: Frame rate over time for test 1.
 ### ![Test 1 GraphSmall](https://github.com/user-attachments/assets/d21d24f9-0506-476e-8c31-7f892299c716)
 
 # Test 2
@@ -74,7 +74,7 @@ Mesh Cube: started off at a low frame rate, but as opposed to the other two obje
 
 Mesh Cube average FPS: 15,73
 
-Figure 4: Frame rate over time for test 2.
+Figure 5: Frame rate over time for test 2.
 ### ![Test 2 GraphSmall](https://github.com/user-attachments/assets/dafd991d-fa2b-42a6-9e1a-6345bf16ca07)
 
 # Conclusion
